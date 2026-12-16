@@ -6,7 +6,7 @@
     "coverageStart": "2026-01-01",
     "count": 252,
     "brands": 94,
-    "revision": 135,
+    "revision": 136,
     "domain": "watchdropindex.com",
     "imagesResolved": 224,
     "lastImageSweep": "2026-12-16",
@@ -20,15 +20,6 @@
       "note": "Lowell, 2026-08-05: one-off raise to unblock the buy-link search-and-verify pass. Lapses on its own Monday 2026-08-10 — the standing ceiling in WEEKLY_BUDGET_CAD is unchanged at 5."
     },
     "readability": [
-      {
-        "date": "2026-11-19",
-        "runner": "github-actions",
-        "product": 101,
-        "listing": 37,
-        "brand": 30,
-        "none": 0,
-        "unreadable": 84
-      },
       {
         "date": "2026-11-20",
         "runner": "github-actions",
@@ -238,6 +229,15 @@
       },
       {
         "date": "2026-12-15",
+        "runner": "github-actions",
+        "product": 96,
+        "listing": 37,
+        "brand": 35,
+        "none": 0,
+        "unreadable": 84
+      },
+      {
+        "date": "2026-12-16",
         "runner": "github-actions",
         "product": 96,
         "listing": 37,
